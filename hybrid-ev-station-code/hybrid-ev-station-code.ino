@@ -4,13 +4,13 @@
 #include <Adafruit_INA219.h>
 
 /* ------------ WiFi Credentials ------------ */
-const char* ssid = "AirFiber-Rov1ne";
-const char* password = "mahBeegahY9quo9O";
+const char* ssid = "SSID";
+const char* password = "PASSWED";
 
 /* ------------ ThingSpeak Settings ---------- */
 WiFiClient client;
-unsigned long channelID = 3253601;
-const char* writeAPIKey = "7RU99T6B0X2I5SOE";
+unsigned long channelID = channel_number;
+const char* writeAPIKey = "thingspeak_api_key";
 
 /* ------------ INA219 Sensors --------------- */
 Adafruit_INA219 inaSolar(0x40);   // A0=0, A1=0
